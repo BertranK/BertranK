@@ -16,5 +16,5 @@ Here are some ideas to get you started:
 -->
 
 <div align="center">
-  <img src="https://github-profile-toolkit.vercel.app//api/pokemon?user=Bertrand%20K&gen=gen1&starter=eevee-flareon" alt="My Pokemon" />
+  <img src="https://github-profile-toolkit.vercel.app//api/pokemon?user=BertranK&gen=gen1&starter=eevee-flareon" alt="My Pokemon" />
 </div>
